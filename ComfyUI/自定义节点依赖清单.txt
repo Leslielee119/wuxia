@@ -1,0 +1,20 @@
+# 武侠生图工作流 — 自定义节点与依赖清单
+
+源 ComfyUI 版本：commit 2d6b732 (2026-10-01)
+
+## 一、自定义节点依赖
+无（0 个第三方自定义节点）。
+两个工作流全部使用 ComfyUI 官方内置核心节点，无需安装任何 custom_nodes 或插件：
+- UNETLoader
+- LoraLoaderModelOnly
+- CLIPLoader
+- VAELoader
+- CLIPTextEncode
+- TextEncodeQwenImage21（较新版本 ComfyUI 内置，建议目标电脑使用 2026-10 及以上版本）
+- EmptyLatentImage
+- KSampler
+- VAEDecode
+- SaveImage
+
+## 二、输入图片
+无（纯文生图，不含 LoadImage 节点）。
